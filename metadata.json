@@ -1,0 +1,6 @@
+{
+  "name": "YesStyle Hub",
+  "description": "Centralizador automatizado de formularios de colaboración, PR y productos gratis de YesStyle y marcas K-Beauty, con filtros por tipo de producto, fecha límite y búsqueda inteligente en la web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

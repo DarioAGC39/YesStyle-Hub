@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/mini_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_bg_rose"
+    android:padding="8dp">
+
+    <TextView
+        android:id="@+id/tv_mini_mood"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:layout_marginStart="2dp"
+        android:ellipsize="end"
+        android:maxLines="1"
+        android:text="Yuri"
+        android:textColor="#FF420818"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <ViewFlipper
+        android:id="@+id/mini_sparkle_flipper"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_gravity="top|end"
+        android:autoStart="true"
+        android:flipInterval="1500"
+        android:inAnimation="@anim/sparkle_fade_in"
+        android:outAnimation="@anim/sparkle_fade_out">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_widget_sparkle" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_widget_heart_filled" />
+    </ViewFlipper>
+
+    <ViewFlipper
+        android:id="@+id/mini_mascot_flipper"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_gravity="center"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="22dp"
+        android:autoStart="true"
+        android:flipInterval="2900"
+        android:inAnimation="@anim/mascot_bounce_in"
+        android:outAnimation="@anim/mascot_bounce_out">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/widget_mascot_desc"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_mascot_celebrate" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/widget_mascot_desc"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_mascot_excited" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/widget_mascot_desc"
+            android:scaleType="fitCenter"
+            android:src="@drawable/img_mascot_calm" />
+    </ViewFlipper>
+
+    <TextView
+        android:id="@+id/tv_mini_badge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:background="@drawable/widget_pill_rose"
+        android:paddingStart="10dp"
+        android:paddingTop="3dp"
+        android:paddingEnd="10dp"
+        android:paddingBottom="3dp"
+        android:text="32 PR"
+        android:textColor="#FFFFFFFF"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+</FrameLayout>

@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">YesStyle Hub</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_radar">Radar IA</string>
+    <string name="nav_saved">Mis envíos</string>
+    <string name="nav_guide">Guía</string>
+    <string name="action_analyze_add">Analizar</string>
+    <string name="action_open_form">Abrir enlace</string>
+    <string name="action_copy_link">Copiar enlace</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_run_scan">Ejecutar búsqueda profunda</string>
+    <string name="search_placeholder">Buscar marca, producto o campaña…</string>
+    <string name="empty_saved_title">Tu caja PR aún está vacía</string>
+    <string name="empty_saved_subtitle">Guarda formularios o márcalos como postulados para hacer seguimiento de tus fechas límite y envíos.</string>
+    <string name="empty_filter_title">Sin coincidencias</string>
+    <string name="empty_filter_subtitle">Prueba otro tipo de producto o fecha límite, o usa el Radar IA para buscar nuevas convocatorias en internet.</string>
+    <string name="hero_kicker">CURADORÍA K-BEAUTY &amp; PR</string>
+    <string name="hero_title">Oportunidades YesStyle</string>
+    <string name="hero_subtitle">Centraliza portales oficiales, hubs verificados y formularios de colaboración filtrados por categoría y cierre.</string>
+    <string name="radar_title">Radar automatizado</string>
+    <string name="radar_subtitle">Explora la web en tiempo real para detectar nuevos formularios, hubs de PR y convocatorias de marcas asociadas a YesStyle.</string>
+    <string name="safety_banner_title">Regla anti-estafa</string>
+    <string name="safety_banner_body">Nunca pagues envíos, aduanas ni compartas claves. YesStyle gestiona sus productos patrocinados en su portal oficial.</string>
+    <string name="widget_banner_label">Yuri PR Buddy (Grande)</string>
+    <string name="widget_banner_description">Chica K-Beauty animada e interactiva que te avisa de nuevos formularios gratis de YesStyle.</string>
+    <string name="widget_mini_label">Yuri Cute Mini (2×2)</string>
+    <string name="widget_mini_description">Sticker animado y adorable con el contador de formularios activos.</string>
+    <string name="widget_mascot_desc">Yuri, la mascota animada de YesStyle Hub</string>
+    <string name="widget_refresh_desc">Buscar nuevos formularios</string>
+    <string name="notification_channel_name">Nuevos formularios PR</string>
+    <string name="notification_channel_desc">Avisos bonitos cuando llegan nuevos formularios gratis de YesStyle y marcas K-Beauty.</string>
+</resources>
